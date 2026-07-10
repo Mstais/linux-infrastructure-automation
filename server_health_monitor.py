@@ -1,7 +1,7 @@
 import paramiko
 
 # --- YOUR LINUX CREDENTIALS ---
-host_ip = "xxx.xx.xxx.xxx"  # Put the IP you found here
+host_ip = "xxx.xx.xxx.xxx"  # Put the IP here
 username = "xxxxxxxxxxxx"
 password = "xxxxxxxxxxxx"
 
